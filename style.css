@@ -10,6 +10,7 @@ body {
 .navBar {
     padding: 10px;
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     gap: 10px;
     border-bottom: 1px solid black;
@@ -54,6 +55,7 @@ body {
 .categories {
     display: flex;
     padding: 10px;
+    flex-wrap: wrap;
     justify-content: space-around;
     border-bottom: 1px solid black;
 }

@@ -15,6 +15,10 @@ body {
     gap: 10px;
     border-bottom: 1px solid black;
     align-items: center;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 1;
 }
 
 .navBar-s1__title {
@@ -52,6 +56,22 @@ body {
     color: black;
 }
 
+.mylearning{
+    position: relative;
+}
+
+.mylearning__popup{
+    position: absolute;
+    top: 30px;
+    background-color: white;
+    border: solid black 1px;
+    padding: 10px;
+    display: none;
+}
+
+.mylearning:hover .mylearning__popup{
+    display: block;
+}
 .categories {
     display: flex;
     padding: 10px;
@@ -65,6 +85,21 @@ body {
     color: white;
     padding: 10px;
     border-radius: 30px;
+}
+
+
+.sale-mg{
+    position: relative;
+}
+
+.sale-img__offer{
+    position: absolute;
+    top: 40%;
+    right: 5%;
+    background-color: blueviolet;
+    color: white;
+    padding: 20px;
+    width: 250px;
 }
 
 .sale-img img {

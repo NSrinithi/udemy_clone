@@ -10,7 +10,6 @@ body {
 .navBar {
     padding: 10px;
     display: flex;
-    flex-wrap: wrap;
     justify-content: space-between;
     gap: 10px;
     border-bottom: 1px solid black;
@@ -56,6 +55,10 @@ body {
     color: black;
 }
 
+.navBar-s4{
+    display: none;
+}
+
 .mylearning{
     position: relative;
 }
@@ -85,6 +88,17 @@ body {
     color: white;
     padding: 10px;
     border-radius: 30px;
+    cursor: pointer;
+    border:#9E37FB 1px solid;
+
+}
+
+
+.categories p:hover{
+    transition: 1s;
+    background-color: white;
+    color: black;
+    border:#9E37FB 1px solid;
 }
 
 
@@ -96,10 +110,27 @@ body {
     position: absolute;
     top: 40%;
     right: 5%;
-    background-color: blueviolet;
-    color: white;
+    background-color: white;
+    color: black;
+    border: 1px solid black;
     padding: 20px;
-    width: 250px;
+    width: 300px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    animation-name: Zoom;
+    animation-duration: 2s;
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+
+@keyframes Zoom {
+    0%{
+        opacity: 0;
+        transform: scale(0);
+    }
+    100%{
+        opacity: 1;
+        transform: scale(1);
+    }
 }
 
 .sale-img img {
@@ -118,8 +149,7 @@ body {
 }
 
 .card {
-
-    width: 250px;
+    flex-basis: 23%;
 }
 
 .card img {
@@ -175,4 +205,20 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+@media  screen and (max-width : 600px) {
+    .card{
+        flex-basis: 45%;
+    }
+    .categories{
+        display: none;
+    }
+    .navBar-s2,.navBar-s3{
+        display: none;
+    }
+
+    .navBar-s4{
+        display: block;
+    }
 }
